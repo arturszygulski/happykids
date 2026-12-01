@@ -10,8 +10,8 @@
 :root{--ciemny:#2f343b;--ciemny2:#3d434b;--ciemny3:#4a515b;--tlo:#f8f9fa;--tekst:#1f2a37;--szary:#5b6675;--szary2:#4b5563;--szary3:#8a96a3;--pole:#f1f3f5;--nieb:#cfe7fb;--niebT:#1d5f96;--ziel:#92e0a8;--zielT:#1f4d33;--czer:#d94848;--pom:#e0a030}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--tlo);font-family:'Poppins',sans-serif;color:var(--tekst);-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
-body{overflow:hidden}
-#app{height:100vh;height:100dvh;padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0)}
+body{overflow:hidden;position:fixed;inset:0}
+#app{position:absolute;inset:0;height:auto;padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0)}
 button{font-family:'Poppins',sans-serif;cursor:pointer;border:none}
 button:disabled{opacity:.45;cursor:default}
 input,textarea,select{width:100%;border:none;border-radius:10px;background:var(--pole);font-family:'Poppins',sans-serif;font-size:14px;color:var(--tekst);outline:none}

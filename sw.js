@@ -1,6 +1,6 @@
 // Działanie bez internetu: pliki aplikacji zapisane na tablecie
-const WERSJA = 'hk-202612012255';
-const PLIKI = ['./', 'index.html', 'app.js?v=202612012255', 'app.css?v=202612012255', 'pdf.js?v=202612012255', 'manifest.webmanifest',
+const WERSJA = 'hk-202612012302';
+const PLIKI = ['./', 'index.html', 'app.js?v=202612012302', 'app.css?v=202612012302', 'pdf.js?v=202612012302', 'manifest.webmanifest',
   'ikony/ikona-192.png', 'ikony/ikona-512.png',
   'fonts/poppins-latin-400-normal.woff2', 'fonts/poppins-latin-ext-400-normal.woff2',
   'fonts/poppins-latin-500-normal.woff2', 'fonts/poppins-latin-ext-500-normal.woff2',
