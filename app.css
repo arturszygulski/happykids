@@ -356,3 +356,8 @@ label.pole{display:flex;flex-direction:column;gap:4px;font-size:11px;color:var(-
 .a4-klik{cursor:pointer}
 .a4-klik:hover td,.a4-klik:active td{background:#eef6fd}
 .a4-reczne{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;background:#fff1d6;color:#8a5a00;font-size:11px;font-weight:600;vertical-align:middle}
+.rc-bik{display:inline-flex;flex-direction:row;align-items:center;gap:12px;height:56px;padding:0 18px 0 8px;border-radius:12px;background:#fff;color:var(--tekst);font-size:14px;font-weight:600;white-space:nowrap;line-height:1;flex-shrink:0}
+.rc-bik .ik{display:flex;align-items:center;justify-content:center;width:40px;height:40px;flex-shrink:0;border-radius:11px}
+.rc-bik.glowny{background:var(--nieb);color:var(--niebT)}
+.rc-akcje{flex-wrap:nowrap!important}
+.rc-akcje .rc-chip{height:32px;padding:0 12px;font-size:12px}
