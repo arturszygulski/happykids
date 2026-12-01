@@ -261,3 +261,55 @@ label.pole{display:flex;flex-direction:column;gap:4px;font-size:11px;color:var(-
 .dz-zmiana .t{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
 .dz-zmiana .t b{font-size:14px}.dz-zmiana .t span{font-size:12px;color:var(--szary)}
 .dz-zmiana .kw{width:90px;text-align:right;font-size:14px;font-weight:600;white-space:nowrap}
+
+/* Rachunki */
+.rc{display:flex;gap:16px;height:100%;min-height:0}
+.rc-lewa{flex:0 0 auto;width:470px;display:flex;flex-direction:column;gap:10px;min-height:0}
+.rc-lewa .filtr button{font-size:12px}
+.rc-w{display:grid!important;grid-template-columns:minmax(0,1fr) auto 72px 112px;align-items:center;gap:8px;min-height:40px!important}
+.rc-w.akt{background:#eaf4fd!important}
+.rc-w .im{font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rc-w .zw{font-size:11px;color:var(--szary3);white-space:nowrap}
+.rc-w .su{font-size:13px;font-weight:600;text-align:right;color:var(--tekst)!important}
+.rc-chip{display:inline-flex;align-items:center;justify-content:center;height:24px;padding:0 9px;border-radius:999px;font-size:11px;font-weight:600;white-space:nowrap}
+.rc-podsum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 14px;padding:8px 12px;border-radius:12px;background:#fff;font-size:12px;color:var(--szary2);flex-shrink:0}
+.rc-podsum strong{color:var(--tekst)}
+.rc-prawa{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:10px;min-height:0}
+.rc-akcje{display:flex;flex-wrap:wrap;align-items:center;gap:8px;flex-shrink:0}
+.rc-akcje .btn{height:42px}
+.rc-dok{display:flex;gap:6px;flex-wrap:wrap;flex-shrink:0}
+.rc-indyw{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 12px;border-radius:12px;background:#fff;flex-shrink:0}
+.rc-poz{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 4px 0 10px;border-radius:9px;background:#f1f3f5;font-size:12px}
+.rc-poz button{width:24px;height:24px;border-radius:7px;background:#fff;color:var(--szary);font-size:14px}
+.rc-podglad{flex:1 1 auto;min-height:0;overflow:auto;display:flex;justify-content:center;padding:4px 0;border-radius:14px;background:#eceff2}
+.rc-kontrola{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid #f0f2f5}
+.rc-kontrola .ik{flex-shrink:0;display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:7px;color:#fff;font-size:12px;font-weight:700}
+.rc-kontrola .tx{display:flex;flex-direction:column;min-width:0}
+.rc-kontrola .tx b{font-size:13px;font-weight:600}
+.rc-kontrola .tx span{font-size:11px;color:var(--szary)}
+.rc-wyst{display:grid;grid-template-columns:96px minmax(0,1fr) 110px 104px;align-items:center;gap:8px;min-height:40px;padding:0 8px;border-radius:10px;background:transparent;text-align:left;border-top:1px solid #f0f2f5;flex-shrink:0}
+.rc-wyst .nr{font-size:12px;color:var(--szary)}.rc-wyst .im{font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rc-wyst .su{font-size:13px;font-weight:600;text-align:right}
+.rc-mail{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:12px;background:var(--tlo);font-size:14px}
+.rc-postep{height:6px;border-radius:3px;background:#eceff2;overflow:hidden}
+.rc-postep span{display:block;height:100%;background:var(--ziel)}
+
+/* Wydruk A4 (podgląd) */
+.a4-ramka{position:relative;flex-shrink:0;box-shadow:0 4px 18px rgba(15,23,42,.12);background:#fff}
+.a4{position:absolute;top:0;left:0;width:794px;height:1123px;transform-origin:0 0;padding:56px 60px 44px;background:#fff;font-size:13px;color:#1f2a37;display:flex;flex-direction:column}
+.a4-gora{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding-bottom:22px;border-bottom:3px solid #1f2a37}
+.a4-marka{display:flex;align-items:center;gap:12px}
+.a4-marka img{max-height:64px;max-width:190px;object-fit:contain}
+.a4-marka b{font-size:22px;font-weight:700}
+.a4-ik{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:18px;background:#a9d5f9;color:#1d5f96}
+.a4-tyt{text-align:right}.a4-tyt .t{font-size:34px;font-weight:700;letter-spacing:1px;line-height:1.1}.a4-tyt .n{margin-top:6px;font-size:17px;font-weight:600}.a4-tyt .m{margin-top:2px;font-size:11px}
+.a4-strony{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin:30px 0 26px}
+.a4-strony>div{display:flex;flex-direction:column;gap:2px}
+.a4-strony .et{font-size:11px;font-weight:700;letter-spacing:1px;color:#5b6675;margin-bottom:6px}
+.a4-tab{width:100%;border-collapse:collapse;margin:18px 0 26px}
+.a4-tab th{padding:8px 6px;text-align:left;font-weight:600;border-bottom:2px solid #9aa4ae}
+.a4-tab td{padding:9px 6px;border-bottom:1px solid #e6eaee;vertical-align:top}
+.a4-tab .r{text-align:right}.a4-tab .op{font-size:11px;color:#4b5563}
+.a4-suma{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-radius:10px;background:#f1f3f5;font-size:17px;font-weight:700}
+.a4-plat{display:flex;flex-direction:column;gap:3px;padding:12px 16px;border-radius:10px;background:#f8f9fa}
+.a4-plat strong{font-weight:600}
+.a4-stopka{margin-top:auto;padding-top:18px;border-top:1px solid #e6eaee;text-align:center;color:#4b5563}
