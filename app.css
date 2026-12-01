@@ -11,7 +11,7 @@
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:var(--tlo);font-family:'Poppins',sans-serif;color:var(--tekst);-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
 body{overflow:hidden}
-#app{height:100vh;height:100dvh}
+#app{height:100vh;height:100dvh;padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0)}
 button{font-family:'Poppins',sans-serif;cursor:pointer;border:none}
 button:disabled{opacity:.45;cursor:default}
 input,textarea,select{width:100%;border:none;border-radius:10px;background:var(--pole);font-family:'Poppins',sans-serif;font-size:14px;color:var(--tekst);outline:none}
