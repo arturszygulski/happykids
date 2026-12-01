@@ -371,3 +371,14 @@ label.pole{display:flex;flex-direction:column;gap:4px;font-size:11px;color:var(-
 .dz-wyb small{display:block;font-size:12px;font-weight:500;color:#5b6675}
 .dz-wyb.akt{outline:4px solid #1d6fb8;outline-offset:3px}
 .dz-wyb .znak{position:absolute;top:-10px;right:-10px;width:26px;height:26px;border-radius:50%;background:#1d6fb8;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px #fff}
+.kafle4{display:grid;grid-template-columns:repeat(2,min(300px,38vh));gap:24px}
+.kafel4{aspect-ratio:1/1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;border-radius:28px;background:var(--ciemny2);color:#fff;text-align:center}
+.kafel4 .ik{display:flex;align-items:center;justify-content:center;width:110px;height:110px;border-radius:30px}
+.kafel4 b{font-size:30px;font-weight:700;line-height:1}
+.kafel4.logo4{background:#fff;overflow:hidden;padding:30px;box-sizing:border-box}
+.kafel4.logo4 img{width:100%;height:100%;object-fit:contain}
+.kafel4.logo4 svg{display:block}
+.kafel4.data4{gap:6px}
+.kafel4.data4 span{font-size:26px;font-weight:600}
+.kafel4.data4 strong{font-size:120px;font-weight:700;line-height:1}
+.kafel4.data4 small{margin-top:6px;font-size:14px;font-weight:500;opacity:.75}
